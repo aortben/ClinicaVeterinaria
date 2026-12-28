@@ -1,10 +1,10 @@
 INSERT INTO cliente (nombre, apellidos, dni, telefono, email, direccion) VALUES
-('Vicente', 'Ruinez', '47344525C', '+34 655 88 77 11', 'vicenteruinez@tia.com', 'La tia'),
-('Esther', 'Díaz Navarro', '29876543Z', '+34 687 12 34 56', 'esther.diaz.navarro@hotmail.com', 'Avda. Libertad 45'),
-('Alvaro', 'Ortega Benitez', '47344555K', '+34 637 18 51 35', 'alvaroortegabenitez03@gmail.com', 'Calle 3 de abril 24'),
-('Ricardo', 'Soto Gil', '71009876Q', '+34 722 33 44 55', 'r.soto.gil@outlook.es', 'Plaza Mayor 1, Bajo'),
-('Silvia', 'Gómez Martín', '50123987F', '+34 633 99 00 11', 'silvia.gomez@gmail.com', 'Paseo de Gracia 101'),
-('Javier', 'Hernández Paz', '45678123G', '+34 699 88 77 66', 'javi.hpaz@hotmail.com', 'Calle Alameda 5, 2º');
+('Vicente', 'Rubio Lara', '00000001R', '+34 600 00 00 01', 'vicente.rubio@example.com', 'Calle Olmo 7'),
+('Esther', 'Díaz Navarro', '00000002W', '+34 600 00 00 02', 'esther.diaz@example.com', 'Avda. Libertad 45'),
+('Marcos', 'Iglesias Vega', '00000003A', '+34 600 00 00 03', 'marcos.iglesias@example.com', 'Calle Naranjo 12'),
+('Ricardo', 'Soto Gil', '00000004G', '+34 600 00 00 04', 'ricardo.soto@example.com', 'Plaza Mayor 1, Bajo'),
+('Silvia', 'Gómez Martín', '00000005M', '+34 600 00 00 05', 'silvia.gomez@example.com', 'Paseo de Gracia 101'),
+('Javier', 'Hernández Paz', '00000006Y', '+34 600 00 00 06', 'javier.hernandez@example.com', 'Calle Alameda 5, 2º');
 
 INSERT INTO veterinario (nombre, apellidos, numero_colegiado, email, especialidad) VALUES
 ('Laura', 'Martínez', 'VET-001', 'laura.martinez.vet@clinica.com', 'Cirugía'),
