@@ -17,8 +17,8 @@
             <ng-container matColumnDef="imagenUrl">
                 <th mat-header-cell *matHeaderCellDef> Foto </th>
                 <td mat-cell *matCellDef="let e">
-                    <img [src]="e.imagenUrl || 'https://via.placeholder.com/40x40?text=🐾'" alt="Foto"
-                        class="pet-photo">
+                    <img *ngIf="e.imagenUrl; else sinFoto" [src]="e.imagenUrl" alt="Foto" class="pet-photo">
+                    <ng-template #sinFoto><mat-icon>pets</mat-icon></ng-template>
                 </td>
             </ng-container>
             <ng-container matColumnDef="nombre">

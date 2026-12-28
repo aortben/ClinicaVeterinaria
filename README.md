@@ -42,7 +42,7 @@ mvn spring-boot:run
 En otra terminal:
 
 ```bash
-# Frontend, en http://localhost:4200
+# Frontend, en http://localhost:3000
 cd frontend
 npm ci
 npm start
